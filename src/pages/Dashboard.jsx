@@ -48,7 +48,7 @@ function Sidebar({ user, isAdmin, onLogout, activeTab, setActiveTab }) {
               {user?.role}
             </span>
           </div>
-          <button onClick={onLogout} className="btn-logout" title="Logout">⏻</button>
+          <button onClick={onLogout} className="btn-logout" title="Logout">Logout</button>
         </div>
         <div style={{fontSize:11,color:'var(--text-muted)',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>
           {user?.email}
